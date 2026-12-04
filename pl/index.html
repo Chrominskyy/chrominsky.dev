@@ -332,6 +332,8 @@ h2 i { font-weight: 200; font-style: italic; color: var(--ink-2); }
 .app-foot a { text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; transition: color .2s, border-color .2s; }
 .app-foot a:hover { color: var(--tint); border-color: var(--tint); }
 .app-foot .badge { margin-right: auto; }
+.app-foot .badge:has(+ .badge) { margin-right: 0; }
+.app-foot:has(.badge + .badge) { column-gap: 12px; }
 .tech { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; padding: 0; list-style: none; }
 .tech li { font-size: 11.5px; padding: 3px 9px; border-radius: 6px; background: color-mix(in srgb, var(--ink) 6%, transparent); color: var(--ink-2); }
 
@@ -537,7 +539,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <figure class="shot"><img src="../assets/shots/mighty-markdown.webp" srcset="../assets/shots/mighty-markdown-480.webp 480w, ../assets/shots/mighty-markdown-760.webp 760w, ../assets/shots/mighty-markdown.webp 1100w" sizes="(max-width: 860px) calc(100vw - 34px), (max-width: 1240px) 45vw, 560px" alt="Mighty Markdown w trybie Split: źródło Markdown obok podglądu" width="1100" height="688" loading="lazy" decoding="async"></figure>
           <div class="app-top">
             <div class="icon"><img src="../assets/icons/mighty-markdown.webp" alt="" width="64" height="64" loading="lazy"></div>
-            <div><h3>Mighty Markdown</h3><div class="platform">macOS</div></div>
+            <div><h3>Mighty Markdown</h3><div class="platform">macOS · iOS · iPadOS</div></div>
           </div>
           <p class="pitch">Natywne miejsce do czytania, pisania i poruszania się po plikach Markdown.</p>
           <ul class="facts">
@@ -548,6 +550,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <ul class="tech" aria-label="Technologie"><li>SwiftUI</li><li>AppKit text</li><li>Swift Markdown</li><li>App Sandbox</li></ul>
           <div class="app-foot">
             <span class="badge live">w Mac App Store</span>
+            <span class="badge dev">iOS w przygotowaniu</span>
             <a href="https://apps.apple.com/app/id6825073540?mt=12" rel="noopener">App Store ↗</a>
             <a href="https://mightymarkdown.chrominsky.dev/">Strona ↗</a>
           </div>

@@ -82,6 +82,7 @@ PAIRS = [
      'Widgety na pulpit dla przypiętych uruchomień. Logowanie przez Microsoft Entra ID albo personal access token.'),
     ('aria-label="Technologies"', 'aria-label="Technologie"', 4),
     ('<span class="badge dev">in development</span>', '<span class="badge dev">w trakcie rozwoju</span>'),
+    ('<span class="badge dev">iOS in development</span>', '<span class="badge dev">iOS w przygotowaniu</span>'),
     ('<span class="badge live">on the Mac App Store</span>', '<span class="badge live">w Mac App Store</span>', 2),
     ('>Website ↗</a>', '>Strona ↗</a>', 4),
     ('alt="Mighty Markdown in Split mode, Markdown source beside the rendered preview"', 'alt="Mighty Markdown w trybie Split: źródło Markdown obok podglądu"'),
